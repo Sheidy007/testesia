@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест Госуслуги</title>
+</head>
+<body>
+    <h2>Тест открытия приложения Госуслуги</h2>
+    
+    <!-- Вариант 1: Просто ссылка на ЕСИА -->
+    <p><a href="https://esia.gosuslugi.ru/login/">1. Ссылка на ЕСИА (https)</a></p>
+    
+    <!-- Вариант 2: Ссылка на госуслуги -->
+    <p><a href="https://www.gosuslugi.ru/">2. Ссылка на Госуслуги</a></p>
+    
+    <!-- Вариант 3: Intent для Android -->
+    <p><a href="intent://www.gosuslugi.ru/#Intent;scheme=https;package=ru.rostel;end">
+        3. Intent (Android) - открыть приложение
+    </a></p>
+    
+    <!-- Вариант 4: Intent с fallback -->
+    <p><a href="intent://#Intent;package=ru.rostel;action=android.intent.action.MAIN;S.browser_fallback_url=https://play.google.com/store/apps/details?id=ru.rostel;end">
+        4. Intent - просто запустить приложение
+    </a></p>
+</body>
+</html>
